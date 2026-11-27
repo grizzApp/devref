@@ -1,0 +1,828 @@
+[
+  {
+    "collection": "Git",
+    "group": "Setup",
+    "name": "Clone repository",
+    "command": "git clone <url>",
+    "description": "Download repository dan riwayatnya."
+  },
+  {
+    "collection": "Git",
+    "group": "Setup",
+    "name": "Initialize",
+    "command": "git init",
+    "description": "Buat repository lokal."
+  },
+  {
+    "collection": "Git",
+    "group": "Setup",
+    "name": "Remote URLs",
+    "command": "git remote -v",
+    "description": "Lihat remote fetch dan push."
+  },
+  {
+    "collection": "Git",
+    "group": "Daily workflow",
+    "name": "Status",
+    "command": "git status -sb",
+    "description": "Ringkasan branch dan perubahan."
+  },
+  {
+    "collection": "Git",
+    "group": "Daily workflow",
+    "name": "Unstaged changes",
+    "command": "git diff",
+    "description": "Lihat perubahan yang belum staged."
+  },
+  {
+    "collection": "Git",
+    "group": "Daily workflow",
+    "name": "Staged changes",
+    "command": "git diff --staged",
+    "description": "Review perubahan sebelum commit."
+  },
+  {
+    "collection": "Git",
+    "group": "Daily workflow",
+    "name": "Stage file",
+    "command": "git add <file>",
+    "description": "Masukkan file tertentu ke staging."
+  },
+  {
+    "collection": "Git",
+    "group": "Daily workflow",
+    "name": "Commit",
+    "command": "git commit -m \"message\"",
+    "description": "Simpan perubahan staged."
+  },
+  {
+    "collection": "Git",
+    "group": "Daily workflow",
+    "name": "Push branch",
+    "command": "git push -u origin <branch>",
+    "description": "Push dan set upstream branch."
+  },
+  {
+    "collection": "Git",
+    "group": "Daily workflow",
+    "name": "Pull safely",
+    "command": "git pull --ff-only",
+    "description": "Update tanpa membuat merge commit; gagal jika divergen."
+  },
+  {
+    "collection": "Git",
+    "group": "Daily workflow",
+    "name": "Fetch",
+    "command": "git fetch --prune",
+    "description": "Ambil referensi remote dan bersihkan remote-tracking branch usang."
+  },
+  {
+    "collection": "Git",
+    "group": "Branches",
+    "name": "List branches",
+    "command": "git branch -av",
+    "description": "Lihat branch lokal dan remote-tracking."
+  },
+  {
+    "collection": "Git",
+    "group": "Branches",
+    "name": "Create branch",
+    "command": "git switch -c feature/name",
+    "description": "Buat dan pindah ke branch baru."
+  },
+  {
+    "collection": "Git",
+    "group": "Branches",
+    "name": "Switch branch",
+    "command": "git switch <branch>",
+    "description": "Pindah ke branch yang ada."
+  },
+  {
+    "collection": "Git",
+    "group": "Branches",
+    "name": "Merge",
+    "command": "git merge <branch>",
+    "description": "Gabungkan branch ke branch aktif; cek konflik."
+  },
+  {
+    "collection": "Git",
+    "group": "Branches",
+    "name": "Rebase",
+    "command": "git rebase main",
+    "description": "Replay commit branch aktif di atas main; jangan rebase riwayat publik tanpa koordinasi."
+  },
+  {
+    "collection": "Git",
+    "group": "History & recovery",
+    "name": "History",
+    "command": "git log --oneline --graph --all",
+    "description": "Lihat graph riwayat commit."
+  },
+  {
+    "collection": "Git",
+    "group": "History & recovery",
+    "name": "Inspect commit",
+    "command": "git show <commit>",
+    "description": "Lihat perubahan suatu commit."
+  },
+  {
+    "collection": "Git",
+    "group": "History & recovery",
+    "name": "Stash",
+    "command": "git stash push -u -m \"work in progress\"",
+    "description": "Simpan perubahan tracked dan untracked sementara."
+  },
+  {
+    "collection": "Git",
+    "group": "History & recovery",
+    "name": "Restore stash",
+    "command": "git stash apply",
+    "description": "Terapkan stash terakhir tanpa menghapusnya."
+  },
+  {
+    "collection": "Git",
+    "group": "History & recovery",
+    "name": "Unstage file",
+    "command": "git restore --staged <file>",
+    "description": "Keluarkan file dari staging; working tree tetap."
+  },
+  {
+    "collection": "Git",
+    "group": "History & recovery",
+    "name": "Revert commit",
+    "command": "git revert <commit>",
+    "description": "Buat commit pembalik tanpa menulis ulang riwayat."
+  },
+  {
+    "collection": "Git",
+    "group": "History & recovery",
+    "name": "Reflog",
+    "command": "git reflog",
+    "description": "Cari riwayat perpindahan HEAD lokal."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Setup",
+    "name": "Check toolchain",
+    "command": "flutter doctor -v",
+    "description": "Diagnostik SDK dan toolchain."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Setup",
+    "name": "List devices",
+    "command": "flutter devices",
+    "description": "Lihat target debug yang tersedia."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Setup",
+    "name": "Create project",
+    "command": "flutter create my_app",
+    "description": "Buat proyek Flutter."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Setup",
+    "name": "SDK version",
+    "command": "flutter --version",
+    "description": "Periksa versi SDK dan Dart."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Run & debug",
+    "name": "Run Linux",
+    "command": "flutter run -d linux",
+    "description": "Debug jika proyek dan plugin mendukung Linux."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Run & debug",
+    "name": "Run Chrome",
+    "command": "flutter run -d chrome",
+    "description": "Debug aplikasi web."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Run & debug",
+    "name": "Run Android",
+    "command": "flutter run -d <device-id>",
+    "description": "Gunakan ID dari flutter devices."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Run & debug",
+    "name": "Hot reload",
+    "command": "r",
+    "description": "Tekan pada terminal flutter run yang aktif, bukan shell biasa."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Run & debug",
+    "name": "Hot restart",
+    "command": "R",
+    "description": "Tekan pada sesi flutter run; reset state aplikasi."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Dependencies",
+    "name": "Get dependencies",
+    "command": "flutter pub get",
+    "description": "Resolusi dependency pubspec.yaml."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Dependencies",
+    "name": "Add package",
+    "command": "flutter pub add <package>",
+    "description": "Tambahkan dependency."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Dependencies",
+    "name": "Outdated packages",
+    "command": "flutter pub outdated",
+    "description": "Periksa versi paket dan constraint."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Dependencies",
+    "name": "Dependency tree",
+    "command": "flutter pub deps",
+    "description": "Tampilkan graph dependency."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Quality",
+    "name": "Analyze",
+    "command": "flutter analyze",
+    "description": "Jalankan static analysis."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Quality",
+    "name": "Format",
+    "command": "dart format .",
+    "description": "Format kode Dart dalam direktori proyek."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Quality",
+    "name": "Test",
+    "command": "flutter test",
+    "description": "Jalankan unit dan widget test."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Quality",
+    "name": "Test coverage",
+    "command": "flutter test --coverage",
+    "description": "Hasil coverage/lcov.info."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Build",
+    "name": "Clean artifacts",
+    "command": "flutter clean",
+    "description": "Hapus artefak build dan .dart_tool; jalankan pub get lagi bila diperlukan."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Build",
+    "name": "Android APK",
+    "command": "flutter build apk",
+    "description": "Build APK release."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Build",
+    "name": "Android App Bundle",
+    "command": "flutter build appbundle",
+    "description": "Build AAB untuk distribusi Play Store; periksa signing."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Build",
+    "name": "Web release",
+    "command": "flutter build web",
+    "description": "Output release di build/web."
+  },
+  {
+    "collection": "Flutter",
+    "group": "Build",
+    "name": "Linux release",
+    "command": "flutter build linux",
+    "description": "Build desktop Linux."
+  },
+  {
+    "collection": "Go",
+    "group": "Modules",
+    "name": "Version",
+    "command": "go version",
+    "description": "Periksa versi Go."
+  },
+  {
+    "collection": "Go",
+    "group": "Modules",
+    "name": "Initialize module",
+    "command": "go mod init example.com/myapp",
+    "description": "Buat go.mod dengan module path yang tepat."
+  },
+  {
+    "collection": "Go",
+    "group": "Modules",
+    "name": "Add dependency",
+    "command": "go get example.com/pkg",
+    "description": "Tambahkan atau ubah dependency; ganti path contoh."
+  },
+  {
+    "collection": "Go",
+    "group": "Modules",
+    "name": "Tidy dependencies",
+    "command": "go mod tidy",
+    "description": "Sinkronkan go.mod dan go.sum dengan import."
+  },
+  {
+    "collection": "Go",
+    "group": "Modules",
+    "name": "Download modules",
+    "command": "go mod download",
+    "description": "Unduh dependency modul."
+  },
+  {
+    "collection": "Go",
+    "group": "Modules",
+    "name": "List modules",
+    "command": "go list -m all",
+    "description": "Daftar modul pada build list."
+  },
+  {
+    "collection": "Go",
+    "group": "Development",
+    "name": "Run package",
+    "command": "go run .",
+    "description": "Compile dan jalankan package main aktif."
+  },
+  {
+    "collection": "Go",
+    "group": "Development",
+    "name": "Build executable",
+    "command": "go build -o bin/app .",
+    "description": "Build executable; pastikan direktori bin tersedia."
+  },
+  {
+    "collection": "Go",
+    "group": "Development",
+    "name": "Build packages",
+    "command": "go build ./...",
+    "description": "Periksa build seluruh package dalam modul."
+  },
+  {
+    "collection": "Go",
+    "group": "Development",
+    "name": "Install tool",
+    "command": "go install example.com/tool@latest",
+    "description": "Install executable CLI dari module path yang valid."
+  },
+  {
+    "collection": "Go",
+    "group": "Development",
+    "name": "Environment",
+    "command": "go env",
+    "description": "Lihat konfigurasi environment Go."
+  },
+  {
+    "collection": "Go",
+    "group": "Quality",
+    "name": "Format",
+    "command": "go fmt ./...",
+    "description": "Format package di modul."
+  },
+  {
+    "collection": "Go",
+    "group": "Quality",
+    "name": "Static checks",
+    "command": "go vet ./...",
+    "description": "Analisis kesalahan umum."
+  },
+  {
+    "collection": "Go",
+    "group": "Quality",
+    "name": "Run tests",
+    "command": "go test ./...",
+    "description": "Jalankan semua test pada modul."
+  },
+  {
+    "collection": "Go",
+    "group": "Quality",
+    "name": "Verbose tests",
+    "command": "go test -v ./...",
+    "description": "Tampilkan detail hasil test."
+  },
+  {
+    "collection": "Go",
+    "group": "Quality",
+    "name": "Race detector",
+    "command": "go test -race ./...",
+    "description": "Deteksi data race; perlu platform dan toolchain yang mendukung."
+  },
+  {
+    "collection": "Go",
+    "group": "Quality",
+    "name": "Coverage",
+    "command": "go test -cover ./...",
+    "description": "Tampilkan persentase coverage."
+  },
+  {
+    "collection": "Go",
+    "group": "Quality",
+    "name": "Coverage report",
+    "command": "go test -coverprofile=coverage.out ./...",
+    "description": "Buat profil coverage untuk analisis."
+  },
+  {
+    "collection": "Go",
+    "group": "Quality",
+    "name": "HTML coverage",
+    "command": "go tool cover -html=coverage.out",
+    "description": "Buka laporan coverage HTML."
+  },
+  {
+    "collection": "Go",
+    "group": "Quality",
+    "name": "Benchmarks",
+    "command": "go test -bench=. ./...",
+    "description": "Jalankan benchmark yang tersedia."
+  },
+  {
+    "collection": "Go",
+    "group": "Reference",
+    "name": "Documentation",
+    "command": "go doc net/http",
+    "description": "Baca dokumentasi package standard library."
+  },
+  {
+    "collection": "Linux",
+    "group": "Files",
+    "name": "Current directory",
+    "command": "pwd",
+    "description": "Lokasi direktori aktif."
+  },
+  {
+    "collection": "Linux",
+    "group": "Files",
+    "name": "List files",
+    "command": "ls -lah",
+    "description": "Tampilkan file termasuk tersembunyi."
+  },
+  {
+    "collection": "Linux",
+    "group": "Files",
+    "name": "Find by name",
+    "command": "find . -name '*.dart'",
+    "description": "Cari file secara rekursif."
+  },
+  {
+    "collection": "Linux",
+    "group": "Files",
+    "name": "Search text",
+    "command": "grep -rin 'pattern' .",
+    "description": "Cari teks di file."
+  },
+  {
+    "collection": "Linux",
+    "group": "Files",
+    "name": "Create directory",
+    "command": "mkdir -p <directory>",
+    "description": "Buat direktori beserta parent."
+  },
+  {
+    "collection": "Linux",
+    "group": "Files",
+    "name": "Copy file",
+    "command": "cp -i <source> <destination>",
+    "description": "Salin; konfirmasi sebelum overwrite."
+  },
+  {
+    "collection": "Linux",
+    "group": "Files",
+    "name": "Move file",
+    "command": "mv -i <source> <destination>",
+    "description": "Pindah atau rename; konfirmasi sebelum overwrite."
+  },
+  {
+    "collection": "Linux",
+    "group": "System",
+    "name": "Disk space",
+    "command": "df -h",
+    "description": "Kapasitas filesystem."
+  },
+  {
+    "collection": "Linux",
+    "group": "System",
+    "name": "Directory size",
+    "command": "du -sh ~/.cache",
+    "description": "Total ukuran cache pengguna."
+  },
+  {
+    "collection": "Linux",
+    "group": "System",
+    "name": "Memory usage",
+    "command": "free -h",
+    "description": "Ringkasan RAM dan swap."
+  },
+  {
+    "collection": "Linux",
+    "group": "System",
+    "name": "Process list",
+    "command": "ps aux",
+    "description": "Daftar proses."
+  },
+  {
+    "collection": "Linux",
+    "group": "System",
+    "name": "User services",
+    "command": "systemctl --user list-units --type=service",
+    "description": "Daftar service user aktif."
+  },
+  {
+    "collection": "Linux",
+    "group": "System",
+    "name": "Service logs",
+    "command": "journalctl --user -u <service> -b",
+    "description": "Log service user dari boot saat ini."
+  },
+  {
+    "collection": "Linux",
+    "group": "System",
+    "name": "Boot errors",
+    "command": "journalctl -b -p err",
+    "description": "Lihat pesan error boot saat ini."
+  },
+  {
+    "collection": "Linux",
+    "group": "Network",
+    "name": "IP addresses",
+    "command": "ip -br addr",
+    "description": "Ringkasan interface dan IP."
+  },
+  {
+    "collection": "Linux",
+    "group": "Network",
+    "name": "Listening ports",
+    "command": "ss -tuln",
+    "description": "Lihat port TCP dan UDP yang listening."
+  },
+  {
+    "collection": "Linux",
+    "group": "Network",
+    "name": "HTTP headers",
+    "command": "curl -I https://example.com",
+    "description": "Periksa header respons HTTP."
+  },
+  {
+    "collection": "Linux",
+    "group": "Arch packages",
+    "name": "Search packages",
+    "command": "pacman -Ss <keyword>",
+    "description": "Cari package repo resmi."
+  },
+  {
+    "collection": "Linux",
+    "group": "Arch packages",
+    "name": "Installed package",
+    "command": "pacman -Qi <package>",
+    "description": "Detail package lokal."
+  },
+  {
+    "collection": "Linux",
+    "group": "Arch packages",
+    "name": "File owner",
+    "command": "pacman -Qo <path>",
+    "description": "Cari package pemilik file."
+  },
+  {
+    "collection": "Linux",
+    "group": "Arch packages",
+    "name": "Full system upgrade",
+    "command": "sudo pacman -Syu",
+    "description": "Upgrade penuh; tinjau perubahan sebelum menyetujui."
+  },
+  {
+    "collection": "Linux",
+    "group": "Arch packages",
+    "name": "Install package",
+    "command": "sudo pacman -S <package>",
+    "description": "Install paket; pastikan sistem telah diperbarui penuh."
+  },
+  {
+    "collection": "Linux",
+    "group": "Arch packages",
+    "name": "Orphan packages",
+    "command": "pacman -Qdt",
+    "description": "Daftar dependency yang tidak diperlukan; review sebelum menghapus."
+  },
+  {
+    "collection": "Firebase / ADB",
+    "group": "Firebase",
+    "name": "Login CLI",
+    "command": "firebase login",
+    "description": "Autentikasi Firebase CLI via browser."
+  },
+  {
+    "collection": "Firebase / ADB",
+    "group": "Firebase",
+    "name": "List projects",
+    "command": "firebase projects:list",
+    "description": "Lihat project yang dapat diakses."
+  },
+  {
+    "collection": "Firebase / ADB",
+    "group": "Firebase",
+    "name": "Select project",
+    "command": "firebase use <project-id>",
+    "description": "Pilih project aktif; periksa ID dengan teliti."
+  },
+  {
+    "collection": "Firebase / ADB",
+    "group": "Firebase",
+    "name": "Configure FlutterFire",
+    "command": "flutterfire configure",
+    "description": "Generate firebase_options.dart sesuai platform."
+  },
+  {
+    "collection": "Firebase / ADB",
+    "group": "Firebase",
+    "name": "Start emulators",
+    "command": "firebase emulators:start",
+    "description": "Jalankan emulator lokal yang telah dikonfigurasi."
+  },
+  {
+    "collection": "Firebase / ADB",
+    "group": "Firebase",
+    "name": "Deploy hosting",
+    "command": "firebase deploy --only hosting --project <project-id>",
+    "description": "Publikasikan hosting ke project yang disebutkan; periksa target."
+  },
+  {
+    "collection": "Firebase / ADB",
+    "group": "Android",
+    "name": "ADB devices",
+    "command": "adb devices -l",
+    "description": "Periksa koneksi dan authorization Android."
+  },
+  {
+    "collection": "Firebase / ADB",
+    "group": "Android",
+    "name": "Device shell",
+    "command": "adb shell",
+    "description": "Buka shell Android yang terhubung."
+  },
+  {
+    "collection": "Firebase / ADB",
+    "group": "Android",
+    "name": "Logcat",
+    "command": "adb logcat",
+    "description": "Pantau log perangkat."
+  },
+  {
+    "collection": "Firebase / ADB",
+    "group": "Android",
+    "name": "Install APK",
+    "command": "adb install -r <file.apk>",
+    "description": "Install atau update APK pada perangkat target."
+  },
+  {
+    "collection": "Firebase / ADB",
+    "group": "Android",
+    "name": "Restart ADB server",
+    "command": "adb kill-server; adb start-server",
+    "description": "Restart server ADB lokal."
+  },
+  {
+    "collection": "Web / API",
+    "group": "Node.js",
+    "name": "Install dependencies",
+    "command": "npm install",
+    "description": "Install dependency berdasarkan package.json."
+  },
+  {
+    "collection": "Web / API",
+    "group": "Node.js",
+    "name": "Reproducible install",
+    "command": "npm ci",
+    "description": "Install sesuai lockfile; mengganti node_modules."
+  },
+  {
+    "collection": "Web / API",
+    "group": "Node.js",
+    "name": "Development server",
+    "command": "npm run dev",
+    "description": "Jalankan script dev jika tersedia."
+  },
+  {
+    "collection": "Web / API",
+    "group": "Node.js",
+    "name": "Build",
+    "command": "npm run build",
+    "description": "Jalankan script build jika tersedia."
+  },
+  {
+    "collection": "Web / API",
+    "group": "Node.js",
+    "name": "List scripts",
+    "command": "npm run",
+    "description": "Lihat script proyek."
+  },
+  {
+    "collection": "Web / API",
+    "group": "HTTP",
+    "name": "GET request",
+    "command": "curl https://api.example.com/items",
+    "description": "Kirim GET; ganti URL contoh."
+  },
+  {
+    "collection": "Web / API",
+    "group": "HTTP",
+    "name": "JSON POST",
+    "command": "curl -X POST -H 'Content-Type: application/json' -d '{\"name\":\"demo\"}' https://api.example.com/items",
+    "description": "Kirim JSON ke endpoint contoh; POST dapat mengubah data."
+  },
+  {
+    "collection": "Web / API",
+    "group": "HTTP",
+    "name": "Inspect response",
+    "command": "curl -i https://example.com",
+    "description": "Lihat header dan body respons."
+  },
+  {
+    "collection": "SQL",
+    "group": "Read",
+    "name": "Select columns",
+    "command": "SELECT id, name FROM users;",
+    "description": "Ambil kolom tertentu."
+  },
+  {
+    "collection": "SQL",
+    "group": "Read",
+    "name": "Filter rows",
+    "command": "SELECT * FROM users WHERE id = 1;",
+    "description": "Filter kondisi."
+  },
+  {
+    "collection": "SQL",
+    "group": "Read",
+    "name": "Sort and limit",
+    "command": "SELECT * FROM users ORDER BY id DESC LIMIT 10;",
+    "description": "Ambil 10 baris berdasarkan ID terbesar."
+  },
+  {
+    "collection": "SQL",
+    "group": "Read",
+    "name": "Join tables",
+    "command": "SELECT * FROM users u JOIN orders o ON u.id = o.user_id;",
+    "description": "Gabungkan baris yang cocok."
+  },
+  {
+    "collection": "SQL",
+    "group": "Read",
+    "name": "Group and count",
+    "command": "SELECT status, COUNT(*) FROM orders GROUP BY status;",
+    "description": "Agregasi jumlah per status."
+  },
+  {
+    "collection": "SQL",
+    "group": "Write",
+    "name": "Insert row",
+    "command": "INSERT INTO users (name) VALUES ('demo');",
+    "description": "Tambah baris; sesuaikan schema."
+  },
+  {
+    "collection": "SQL",
+    "group": "Write",
+    "name": "Update row",
+    "command": "UPDATE users SET name = 'demo' WHERE id = 1;",
+    "description": "Mengubah data; periksa WHERE dan target database."
+  },
+  {
+    "collection": "SQL",
+    "group": "PostgreSQL",
+    "name": "Connect database",
+    "command": "psql -h localhost -U <user> -d <database>",
+    "description": "Buka client PostgreSQL."
+  },
+  {
+    "collection": "SQL",
+    "group": "PostgreSQL",
+    "name": "List tables",
+    "command": "\\dt",
+    "description": "Jalankan di dalam psql."
+  },
+  {
+    "collection": "SQL",
+    "group": "PostgreSQL",
+    "name": "Describe table",
+    "command": "\\d users",
+    "description": "Lihat schema tabel dalam psql."
+  }
+]
