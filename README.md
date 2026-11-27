@@ -150,4 +150,8 @@ Replace `YOUR_BACKUP` with the actual suffix. Existing commands are shared by v6
 
 ## License
 
-No open-source license has been selected yet. Public visibility does not itself grant permission to redistribute or modify the source.
+devref is licensed under the [GNU General Public License, version 3 (GPL-3.0-only)](LICENSE).
+
+You may use, study, modify and redistribute the software under the terms of the GPLv3. The software is provided without warranty. See [LICENSE](LICENSE) for the complete license terms.
+
+PyQt6 is a separate dependency distributed under its own licensing terms.
