@@ -4,6 +4,20 @@
 
 A lightweight, offline, local-first developer reference manager for Linux, built with Python, PyQt6 and SQLite. Store, organize, search and copy frequently used commands. devref never executes commands.
 
+![devref v7.1 — Nord theme](screenshots/main-window-nord.png)
+
+## Screenshots
+
+| Catppuccin Mocha | Collapsed sidebar |
+| --- | --- |
+| ![Catppuccin Mocha main window](screenshots/main-window-catppuccin.png) | ![Collapsed sidebar](screenshots/collapsed-sidebar.png) |
+
+| New command | Preferences |
+| --- | --- |
+| ![New command dialog](screenshots/command-editor.png) | ![Appearance preferences](screenshots/preferences.png) |
+
+Actual desktop screenshots of devref v7.1.
+
 ## Features
 
 - 118 built-in developer commands, custom commands and collections.
@@ -147,6 +161,10 @@ cp -p ~/.local/bin/kde-cheatsheet.py.bak.YOUR_BACKUP ~/.local/bin/kde-cheatsheet
 
 Replace `YOUR_BACKUP` with the actual suffix. Existing commands are shared by v6 and v7 because the schema is unchanged. The pre-v7 database backup is for disaster recovery; do not overwrite the live database merely to roll back the UI, as that would discard changes since the backup.
 
+
+## Theme credits
+
+Devref includes unofficial color palette adaptations of Catppuccin Mocha, Tokyo Night, Gruvbox Dark, Nord, Dracula and One Dark. Thanks to the original theme creators. See [third-party notices](THIRD_PARTY_NOTICES.md) for upstream sources and license details.
 
 ## License
 
